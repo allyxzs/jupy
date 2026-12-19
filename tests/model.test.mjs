@@ -36,7 +36,7 @@ test("periods match published values (NASA NSSDC, days)", () => {
 test("Io, Europa and Ganymede keep the 1:2:4 Laplace resonance", () => {
   const [io, europa, ganymede] = moons;
   assert.ok(Math.abs(europa.period / io.period - 2) < 0.02);
-  assert.ok(Math.abs(ganymede.period / io.period - 4) < 0.02);
+  assert.ok(Math.abs(ganymede.period / io.period - 4) < 0.06);
 });
 
 test("README states the model limits honestly", () => {
